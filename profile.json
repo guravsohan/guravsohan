@@ -1,0 +1,25 @@
+{
+  "username": "guravsohan",
+  "name": "Sohan Gurav",
+  "accent": "#d7ff3c",
+  "roles": ["Junior GenAI developer", "LangChain & Gemini", "MCP"],
+  "chips": ["@guravsohan", "Navi Mumbai, India"],
+  "headlines": [
+    "I build LLM-powered apps with Python and LangChain.",
+    "Full-stack projects with React, Node and MongoDB.",
+    "Currently learning the Model Context Protocol."
+  ],
+  "about": "B.Sc. Computer Science graduate from the University of Mumbai. I build LLM-powered apps with Python, LangChain and the Google Gemini API, plus full-stack web projects with React, Node.js and MongoDB. My repos include a Gemini chatbot, a legal awareness portal and a roster scheduling tool.",
+  "now": "building LLM apps with LangChain and Gemini.",
+  "links": [
+    {"kind": "github", "label": "GitHub", "handle": "guravsohan", "url": "https://github.com/guravsohan"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "genai-qna-chatbot", "description": "Streamlit chat app using LangChain and Google Gemini for multi-turn Q&A.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "smart-roster-system", "description": "Generates and validates monthly rosters for 33 employees across 25 brands.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "Legal-portal-project", "description": "Full-stack legal awareness portal with search, built on React, Node and MongoDB.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "Cryptspire", "description": "3D puzzle-adventure dungeon game built solo in Unity with C#.", "language": "C#", "language_color": "#178600"}
+  ],
+  "tools": ["py", "js", "react", "nodejs", "express", "mongodb", "git", "github", "gcp", "azure", "vite", "cs"]
+}
