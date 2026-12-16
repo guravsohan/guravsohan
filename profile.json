@@ -19,7 +19,8 @@
     {"repo": "genai-qna-chatbot", "description": "Streamlit chat app using LangChain and Google Gemini for multi-turn Q&A.", "language": "Python", "language_color": "#3572A5"},
     {"repo": "smart-roster-system", "description": "Generates and validates monthly rosters for 33 employees across 25 brands.", "language": "JavaScript", "language_color": "#f1e05a"},
     {"repo": "Legal-portal-project", "description": "Full-stack legal awareness portal with search, built on React, Node and MongoDB.", "language": "JavaScript", "language_color": "#f1e05a"},
-    {"repo": "Cryptspire", "description": "3D puzzle-adventure dungeon game built solo in Unity with C#.", "language": "C#", "language_color": "#178600"}
+    {"repo": "Cryptspire", "description": "3D puzzle-adventure dungeon game built solo in Unity with C#.", "language": "C#", "language_color": "#178600"},
+    {"repo": "search_agent.py", "description": "AI search assistant using LangChain, Groq and Google Search with streaming answers.", "language": "Python", "language_color": "#3572A5"}
   ],
   "tools": ["py", "js", "react", "nodejs", "express", "mongodb", "git", "github", "gcp", "azure", "vite", "cs"]
 }
