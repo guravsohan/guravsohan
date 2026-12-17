@@ -19,6 +19,7 @@
   <a href="https://github.com/guravsohan/smart-roster-system"><img src="assets/project-2.svg" width="49%" alt="smart-roster-system: Generates and validates monthly rosters for 33 employees across 25 brands."></a>
   <a href="https://github.com/guravsohan/Legal-portal-project"><img src="assets/project-3.svg" width="49%" alt="Legal-portal-project: Full-stack legal awareness portal with search, built on React, Node and MongoDB."></a>
   <a href="https://github.com/guravsohan/Cryptspire"><img src="assets/project-4.svg" width="49%" alt="Cryptspire: 3D puzzle-adventure dungeon game built solo in Unity with C#."></a>
+  <a href="https://github.com/guravsohan/search_agent.py"><img src="assets/project-5.svg"></a>
 </p>
 
 <p align="center">
