@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="I build LLM-powered apps with Python and LangChain. Full-stack projects with React, Node and MongoDB. Currently learning the Model Context Protocol. B.Sc. Computer Science graduate from the University of Mumbai. I build LLM-powered apps with Python, LangChain and the Google Gemini API, plus full-stack web projects with React, Node.js and MongoDB. My repos include a Gemini chatbot, a legal awareness portal and a roster scheduling tool. Right now: building LLM apps with LangChain and Gemini.">
+  <img src="assets/about.svg" width="100%" alt="I build LLM-powered apps with Python and LangChain. Full-stack projects with React, Node and MongoDB. Currently learning the Model Context Protocol. B.Sc. Computer Science graduate from the University of Mumbai. I build LLM-powered apps with Python, LangChain and the Google Gemini API, plus full-stack web projects with React, Node.js and MongoDB. My repos include a Gemini chatbot, a legal awareness portal and a RAG chatbot with live LLM evaluation. Right now: building LLM apps with LangChain and Gemini.">
 </p>
 
 <p align="center">
@@ -16,10 +16,10 @@
 
 <p align="center">
   <a href="https://github.com/guravsohan/genai-qna-chatbot"><img src="assets/project-1.svg" width="49%" alt="genai-qna-chatbot: Streamlit chat app using LangChain and Google Gemini for multi-turn Q&amp;A."></a>
-  <a href="https://github.com/guravsohan/smart-roster-system"><img src="assets/project-2.svg" width="49%" alt="smart-roster-system: Generates and validates monthly rosters for 33 employees across 25 brands."></a>
+  <a href="https://github.com/guravsohan/rag-live-eval"><img src="assets/project-2.svg" width="49%" alt="rag-live-eval: RAG chatbot that scores every answer for faithfulness, relevance, speed and tokens."></a>
   <a href="https://github.com/guravsohan/Legal-portal-project"><img src="assets/project-3.svg" width="49%" alt="Legal-portal-project: Full-stack legal awareness portal with search, built on React, Node and MongoDB."></a>
   <a href="https://github.com/guravsohan/Cryptspire"><img src="assets/project-4.svg" width="49%" alt="Cryptspire: 3D puzzle-adventure dungeon game built solo in Unity with C#."></a>
-  <a href="https://github.com/guravsohan/search_agent.py"><img src="assets/project-5.svg"></a>
+  <a href="https://github.com/guravsohan/search_agent.py"><img src="assets/project-5.svg" width="49%" alt="search_agent.py: AI search agent with streaming answers, built on LangChain, Groq and Google Search."></a>
 </p>
 
 <p align="center">
